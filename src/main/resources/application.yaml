@@ -1,3 +1,7 @@
 spring:
   application:
     name: vente-chaussure-nbdieye
+  datasource:
+    username: nbdieye
+    password: ventechaussure1
+    url: jdbc://localhost:3306/ventechaussure1
